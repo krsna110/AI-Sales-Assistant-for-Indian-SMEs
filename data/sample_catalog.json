@@ -1,0 +1,82 @@
+[
+    {
+        "product_id": 101,
+        "name": "Redmi Note 13 Pro",
+        "description": "Powerful smartphone with a great camera and long battery life. 8GB RAM, 128GB Storage.",
+        "price_inr": 18999,
+        "category": "phones",
+        "brand": "Redmi"
+    },
+    {
+        "product_id": 102,
+        "name": "Samsung Galaxy F15",
+        "description": "Budget-friendly smartphone with a vibrant display and decent performance. 6GB RAM, 64GB Storage.",
+        "price_inr": 12499,
+        "category": "phones",
+        "brand": "Samsung"
+    },
+    {
+        "product_id": 103,
+        "name": "Apple iPhone 15",
+        "description": "Flagship iPhone with A17 Bionic chip, amazing camera system, and sleek design. 128GB Storage.",
+        "price_inr": 79900,
+        "category": "phones",
+        "brand": "Apple"
+    },
+    {
+        "product_id": 201,
+        "name": "HP Pavilion 15",
+        "description": "Versatile laptop for work and entertainment. Intel Core i5, 8GB RAM, 512GB SSD.",
+        "price_inr": 55000,
+        "category": "laptops",
+        "brand": "HP"
+    },
+    {
+        "product_id": 202,
+        "name": "Dell Inspiron 14",
+        "description": "Compact and lightweight laptop, perfect for students and professionals. AMD Ryzen 5, 8GB RAM, 256GB SSD.",
+        "price_inr": 48000,
+        "category": "laptops",
+        "brand": "Dell"
+    },
+    {
+        "product_id": 203,
+        "name": "MacBook Air M3",
+        "description": "Super thin and powerful laptop with Apple M3 chip, silent fanless design, and incredible battery life. 8GB RAM, 256GB SSD.",
+        "price_inr": 114900,
+        "category": "laptops",
+        "brand": "Apple"
+    },
+    {
+        "product_id": 301,
+        "name": "JBL C100SI Headphones",
+        "description": "In-ear headphones with powerful bass and microphone for calls.",
+        "price_inr": 799,
+        "category": "accessories",
+        "brand": "JBL"
+    },
+    {
+        "product_id": 302,
+        "name": "Logitech K380 Keyboard",
+        "description": "Multi-device Bluetooth keyboard, compact and portable.",
+        "price_inr": 2995,
+        "category": "accessories",
+        "brand": "Logitech"
+    },
+    {
+        "product_id": 303,
+        "name": "Samsung 25W Travel Adapter",
+        "description": "Super fast charging adapter for Samsung phones and other compatible devices.",
+        "price_inr": 1299,
+        "category": "accessories",
+        "brand": "Samsung"
+    },
+    {
+        "product_id": 304,
+        "name": "SanDisk Ultra 64GB Pendrive",
+        "description": "High-speed USB 3.0 pendrive for quick data transfers.",
+        "price_inr": 649,
+        "category": "accessories",
+        "brand": "SanDisk"
+    }
+]

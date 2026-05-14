@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+google-generativeai
+pinecone-client
+streamlit
+APScheduler
+python-dotenv
+pydantic
